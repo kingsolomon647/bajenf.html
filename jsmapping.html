@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>multiply every element</h2>
+        <p id="produce_value"></p>
+         <script>
+            var numbers=[28,4,6,9,12,3,3456,345,34,73,547,3,45,3745,73,54,73,4573,45,3,6,3,62,,36,2,46,23,6,10.334,62,3,62,34,62,346,2,3,62,3,62,3,462,34,63,426,34,62,3,462,2,6,43,62,36,,346,2,36,2,6,346,23,46,234,623,46,36,47,23,623,46,23,46,32,623,4,6,23,623,462,234,632,46,2,346,46,]
+            function myfunction(num){
+                return num*10
+            }
+            var newarray=numbers.map(myfunction);
+            document.getElementById("produce_value").innerHTML=newarray;
+         </script>
+    </body>
+</html>
